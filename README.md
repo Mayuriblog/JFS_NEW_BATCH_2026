@@ -1,31 +1,34 @@
-Java Full Stack (JFS) – Learning Flow
+Java Full Stack (JFS) – Step-by-Step Learning Flow
 1. Core Java Programming – Eclipse IDE
-Learn Java fundamentals, OOP concepts, arrays, strings, collections, exception handling, and develop basic Java programs.
-
+- Learn Java basics such as variables, operators, loops, arrays, strings, OOP concepts, collections and exception handling.
+- Develop simple Java programs to understand programming logic and object-oriented application development.
 2. Database Management – MySQL Workbench
-Create databases and tables, perform SQL operations, and understand CRUD operations (Create, Read, Update, Delete).
-
+- Learn how to create databases and tables, define primary and foreign keys, and manage data using SQL.
+- Perform CRUD operations (Insert, Select, Update and Delete) directly in MySQL Workbench.
 3. JDBC – Java Database Connectivity
-Connect Java applications with MySQL databases using JDBC. Perform database operations using Statement, PreparedStatement, and CallableStatement.
-
+- Learn how to connect Java applications with MySQL databases using JDBC.
+- Execute SQL queries from Java programs to insert, retrieve, update and delete database records.
 4. Servlets – Web Application Development
-Develop web applications using Servlets. Receive user input through HTML forms in a browser and store or retrieve data from MySQL using JDBC.
-
+- Learn how to develop web applications using Java Servlets and HTML forms.
+- Collect user data through a web browser and process it using Servlets to store or retrieve information from MySQL.
 5. Session Management – Servlets
-Manage user sessions using HttpSession, Cookies, URL Rewriting, and track user login/logout activities.
-
-6. Maven and Hibernate ORM
-Use Maven to manage project dependencies and build applications. Use Hibernate ORM to map Java objects to database tables and simplify database operations.
-
-7. JPA – Java Persistence API
-Understand standard ORM concepts using JPA, including Entity, EntityManager, and Repository-based persistence.
-
-8. Spring Framework and Spring Boot
-Develop enterprise applications using Dependency Injection, IoC, Spring MVC, Spring Boot, and Spring Data JPA. Build REST APIs.
-
-9. Microservices Architecture
-Develop independent services using Spring Boot, communicate through REST APIs, and understand service discovery, API Gateway, and distributed applications.
-
-Overall Flow:
-
-Core Java → MySQL → JDBC → Servlets → Session Management → Maven → Hibernate → JPA → Spring → Spring Boot → Microservices.
+- Understand how web applications maintain user information across multiple browser requests.
+- Implement login/logout functionality using HttpSession, Cookies and URL Rewriting.
+6. Maven – Project and Dependency Management
+- Learn how to manage Java project structures, external libraries and dependencies using Maven.
+- Use the pom.xml file to automatically download required libraries such as Hibernate and Spring.
+7. Hibernate – ORM Framework
+- Understand Object Relational Mapping (ORM), which connects Java classes and objects with database tables.
+- Perform database operations using Hibernate without writing SQL queries for every operation.
+8. JPA – Java Persistence API
+- Learn JPA as a standard specification for managing Java objects and database persistence.
+- Understand Entity, EntityManager, JPQL and annotations to perform database operations. Hibernate can be used as a JPA implementation.
+9. Spring Framework
+- Learn IoC (Inversion of Control) and Dependency Injection to manage Java objects and their dependencies.
+- Develop loosely coupled applications using Spring Core and Spring MVC.
+10. Spring Boot
+- Simplify Spring application development with auto-configuration and embedded servers.
+- Develop REST APIs and database-driven applications using Spring Boot, Spring Data JPA and MySQL.
+11. Microservices Architecture
+- Understand how to divide a large application into small, independent services.
+- Develop and communicate between microservices using Spring Boot and REST APIs.
